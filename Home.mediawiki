@@ -129,7 +129,7 @@ This command will generate two files. One named HelloWorldlet, the other named H
 
 ''Tip:  Write a batch file or shell script for the command rather than retyping it every time you wish to recompile.'' 
 
-[[http://www.agentfactory.com/index.php/Image:Afme_comp_shot.jpg]]
+[[http://www.agentfactory.com/upload/a/a1/Afme_comp_shot.jpg]]
   
 The above diagram shows the output of the compiler to the console. In this case, the -classpath flag was used rather than the CLASSPATH environmental variable. It is important to remember that the platform script must be compiled from the parent directory, in this case  c:\afme\examples rather than c:\afme\examples\helloworld. The folder c:\afme\examples\helloworld, however, could be used to compile the Java source.
 
