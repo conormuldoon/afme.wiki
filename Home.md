@@ -1,1 +1,0 @@
-The Agent Factory Micro Edition (AFME) Wiki is available at: http://www.agentfactory.com/index.php/AFME_Programming_Guide
