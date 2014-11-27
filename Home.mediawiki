@@ -140,7 +140,7 @@ It should be noted that when compiling the Java code from an IDE, such as Netbea
 In AFME, the user is provided with an interface that enables them to inspect the mental state of the agents as they operate. The interface enables the user to step the agent through an iteration of its control process, to pause the agent, and to start the agent. The following diagram illustrates the interface operating in the standard Sun colour phone emulator. The developer can view the beliefs of the agent, the commitments of the agent, and the commitment rules of the agent as it executes.
 
 
-[[Image:debugger.jpg|center|The AFME mental state debugger]]
+[[http://www.agentfactory.com/upload/7/7a/Debugger.jpg]]
 
 Although the debugging interface is useful during the development stage, the developer is unlikely to want it included in the final distribution of their application. To create an application that does not include the debugger interface, the developer uses a different template when generating the MIDlet and agent platform for the application. The developer can write their own template or use the already existing deployment templates for the  MIDlet, the agent platform, and the migration agent platform. For example, to create a hello world platform without a debugger interface using the pre-existing templates for MIDlet and platform generation, change the hello world platform script to the following and ensure that the template files are added to the classpath when compiling.
 <pre>
