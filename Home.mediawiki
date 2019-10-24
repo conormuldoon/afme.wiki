@@ -18,9 +18,7 @@ The behaviour of agents in AFME is represented using declarative antecedent-cons
 
 
 
-There are two files that must be downloaded in order to use AFME (there is no installation process as such). A Jar file that contains the functionality for the AFME compiler and a Jar file that contains the functionality for the AFME platform.  These files can be downloaded from http://sourceforge.net/projects/agentfactory/files/ and are named compX_X.jar and afmeX_X.jar respectively, where X_X represents the version number e.g. afme3_3.jar represents the Jar file for Version 3.3 of the platform. 
-
-These Jar files should be added to the classpath through either (1) the use of the CLASSPATH environment variable or (2) the use of the -classpath flag when using the software. In the remainder of this user guide, it is assumed that these Jar files are on the classpath. For brevity, the -classpath flag is not used in command line examples but the user can use this flag as an alternative to the CLASSPATH environment variable if they wish.
+There are two files that must be downloaded in order to use AFME. A Jar file that contains the functionality for the AFME compiler and a Jar file that contains the functionality for the AFME platform.  These files can be downloaded from http://sourceforge.net/projects/agentfactory/files/ and are named comp3_3.jar and afme3_3.jar. In the remainder of this user guide, it is assumed that these Jar files are on the classpath.
 
 ==Background==
 
